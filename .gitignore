@@ -1,0 +1,21 @@
+# Node modules (do not commit)
+node_modules/
+
+# Logs
+logs/
+*.log
+.network-errors.log
+
+# Playwright reports & test results
+playwright-report/
+test-results/
+
+# Environment files
+.env
+.env.*
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
